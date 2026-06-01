@@ -14,7 +14,7 @@ To test Gmail Compose functionality for sending an email.
 4. Negative Test Cases
 
 ## Files
--Incubyte_Gmail_Test_Cases.xlsx
+- Incubyte_Gmail_Test_Cases.xlsx
 
 ## Scope Covered
 - Compose Email
